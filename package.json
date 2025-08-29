@@ -1,0 +1,52 @@
+{
+  "name": "koishi-plugin-what-to-drink-today",
+  "description": "今天喝什么",
+  "version": "1.0.0",
+  "main": "lib/index.cjs",
+  "module": "lib/index.mjs",
+  "types": "lib/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "require": "./lib/index.cjs",
+      "import": "./lib/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets"
+  ],
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js",
+    "publish": "yarn npm publish",
+    "lint": "biome check && biome lint",
+    "lint-fix": "biome format --write && biome lint --write"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Hoshino-Yumetsuki/koishi-plugin-what-to-drink-today",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hoshino-Yumetsuki/koishi-plugin-what-to-drink-today"
+  },
+  "keywords": [
+    "koishi",
+    "plugin",
+    "今天喝什么"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.17.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "koishi": "^4.18.9",
+    "rolldown": "1.0.0-beta.34",
+    "rolldown-plugin-dts": "^0.15.10"
+  },
+  "koishi": {
+    "description": {
+      "zh": "今天喝什么"
+    }
+  }
+}
