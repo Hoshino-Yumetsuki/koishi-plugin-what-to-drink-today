@@ -3,7 +3,7 @@ import dependencies from './package.json' with { type: 'json' }
 import { dts } from 'rolldown-plugin-dts'
 
 const external = new RegExp(
-  `^(node:|${[...Object.getOwnPropertyNames(dependencies.devDependencies), ...Object.getOwnPropertyNames(dependencies.dependencies ? dependencies.dependencies : [])].join('|')})`
+  `^(node:|${[...Object.getOwnPropertyNames(dependencies.devDependencies ? dependencies.devDependencies : []), ...Object.getOwnPropertyNames(dependencies.dependencies ? dependencies.dependencies : [])].join('|')})`
 )
 
 const config = {
